@@ -2,14 +2,14 @@
 Sidewalk Surfer, a Yelp/Instagram clone, is a website for users to discover skate spots and post skate photos/ videos.
 
 
-1. New account creation, log in, log out, and guest/demo login
+1. #New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like posting, comments, following).
 * Logged in users can have a profile page
 * Logged out users can use the map on home page and view profiles, photos, comments
 
-2. Map of Skate spots
+2. #Map of Skate spots
 * Users can click on locations on the map to view location feed
 
 3. Images/ Videos
