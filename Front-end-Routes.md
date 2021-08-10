@@ -11,12 +11,12 @@
 * Likes (BONUS FEATURE) 
 
 3. Media Page ('/media/:id', 'GET', 'POST', 'PUT', and 'DELETE')
-* Comments - ('/media/:id/comments/:id', 'GET', 'POST', 'PUT', and 'DELETE')
+* Comments
 * Description
 
 4. Profile Page ('/users/:id', 'GET')
 * User's Images/ Videos
-* Followers/ Following - ('/users/:id/followers', 'GET', 'POST', and 'DELETE')
+* Followers/ Following
 
 5. Login ('/login', 'GET' and 'POST')
 * This page displays login form
