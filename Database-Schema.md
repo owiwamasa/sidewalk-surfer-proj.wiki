@@ -1,2 +1,2 @@
 # Database Schema
-test
+![](https://imgur.com/a/b6cgfXP)
