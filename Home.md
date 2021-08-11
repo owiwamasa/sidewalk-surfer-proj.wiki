@@ -1,6 +1,6 @@
 Sidewalk Surfer, a Yelp/Instagram clone, is a website for users to discover skate spots and post skate photos/ videos.
 
-## [API Documentation] (https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/API-Documentation)
+## [API Documentation](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/API-Documentation)
 
 ## [Database Schema](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/Database-Schema)
 
