@@ -75,5 +75,6 @@
 
 4. As a logged-in user, I can see a list of my personally-uploaded posts.
 
+5. As a logged-in user, I can see a list of comments I have made on Posts.
 
 
