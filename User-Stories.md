@@ -32,3 +32,15 @@
 1. As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 2. While on any page of the site:
 > * I can log out of my account and be redirected to a page displaying recent questions.
+
+# Home Page
+***
+
+**While I am on the homepage **
+
+1. Either as an unregistered or registered user, I can see a Google Map with various Spots markers around the Los Angeles area.
+
+2. As a logged-in user, I am able to see my own personal feed of posts from users I'm following.
+
+3. As a logged-out user, I am able to see a list of most recent posts.
+
