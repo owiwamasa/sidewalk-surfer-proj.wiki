@@ -36,7 +36,7 @@
 # Home Page
 ***
 
-**While I am on the homepage **
+**While I am on the homepage**
 
 1. Either as an unregistered or registered user, I can see a Google Map with various Spots markers around the Los Angeles area.
 
