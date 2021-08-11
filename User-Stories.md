@@ -71,7 +71,9 @@
 
 2. As a logged-in user, I have the ability to follow other users.
 
-3. As a logged-in user,
+3. As a logged-in user, I can see a list of users I'm following, and users that are following me.
+
+4. As a logged-in user, I can see a list of my personally-uploaded posts.
 
 
 
