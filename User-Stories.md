@@ -58,7 +58,7 @@
 
 2. As a logged-in user, I am able to make a post to a specific Spot.
 
-3. As a logged-in user, I am able to edit my own post.
+3. As a logged-in user, I am able to edit my own Spot details.
 
 # Media Page
 ***
@@ -69,7 +69,7 @@
 
 2. As a logged-in user, I am able to make a comment on Posts.
 
-3. As a logged-in user, I am able to edit and delete my own comments and posts.
+3. As a logged-in user, I am able to edit and delete my own comments and media posts.
 
 # Profile Page
 ***
