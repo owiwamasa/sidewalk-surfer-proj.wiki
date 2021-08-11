@@ -44,3 +44,34 @@
 
 3. As a logged-out user, I am able to see a list of most recent posts.
 
+# Spot Page
+***
+
+**While I am on the Spots page **
+
+1. Either as an unregistered or registered user, I can see a feed of all Posts from that specific Spot.
+
+2. As a logged-in user, I am able to make a post to a specific Spot.
+
+# Media Page
+***
+
+**While I am on the Media page **
+
+1. Either as an unregistered or registered user, I can see all the comments and description for a particular Post.
+
+2. As a logged-in user, I am able to make a comment on Posts.
+
+# Profile Page
+***
+
+**While I am on the Profile page **
+
+1. Either as an unregistered or registered user, I am able to view profile details of all users.
+
+2. As a logged-in user, I have the ability to follow other users.
+
+3. As a logged-in user,
+
+
+
