@@ -33,16 +33,21 @@
 2. While on any page of the site:
 > * I can log out of my account and be redirected to a page displaying recent questions.
 
-# Home Page
+# Home Page (& Map Feature)
 ***
 
 **While I am on the homepage**
 
 1. Either as an unregistered or registered user, I can see a Google Map with various Spots markers around the Los Angeles area.
+   
 
 2. As a logged-in user, I am able to see my own personal feed of posts from users I'm following.
 
 3. As a logged-out user, I am able to see a list of most recent posts.
+
+**For the Map feature**
+
+1. That user can also select a spot on the Map and be directed to that Spots page.
 
 # Spot Page
 ***
@@ -53,6 +58,8 @@
 
 2. As a logged-in user, I am able to make a post to a specific Spot.
 
+3. As a logged-in user, I am able to edit my own post.
+
 # Media Page
 ***
 
@@ -61,6 +68,8 @@
 1. Either as an unregistered or registered user, I can see all the comments and description for a particular Post.
 
 2. As a logged-in user, I am able to make a comment on Posts.
+
+3. As a logged-in user, I am able to edit and delete my own comments and posts.
 
 # Profile Page
 ***
