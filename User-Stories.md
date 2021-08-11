@@ -47,7 +47,7 @@
 # Spot Page
 ***
 
-**While I am on the Spots page **
+**While I am on the Spots page**
 
 1. Either as an unregistered or registered user, I can see a feed of all Posts from that specific Spot.
 
@@ -56,7 +56,7 @@
 # Media Page
 ***
 
-**While I am on the Media page **
+**While I am on the Media page**
 
 1. Either as an unregistered or registered user, I can see all the comments and description for a particular Post.
 
@@ -65,7 +65,7 @@
 # Profile Page
 ***
 
-**While I am on the Profile page **
+**While I am on the Profile page**
 
 1. Either as an unregistered or registered user, I am able to view profile details of all users.
 
