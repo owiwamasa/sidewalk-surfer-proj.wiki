@@ -4,7 +4,7 @@
 * Map
 * Feed of images/ videos from who you're following
 
-2. Spot Page/ Home Page ( '/spots/:id', [ 'GET', 'POST' ] )
+2. Spot Page ( '/spots/:id', [ 'GET', 'POST' ] )
 * Feed of images/ videos for this spot 
 * Preview of recent comments for each image/ video post
 * Description
