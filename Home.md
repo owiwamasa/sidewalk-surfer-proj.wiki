@@ -4,7 +4,7 @@
 
 ## [Database Schema](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/Database-Schema)
 
-## [Front end Routes](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/Front-end-Routes)
+## [Front-End Routes](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/Front-end-Routes)
 
 ## [MVP Features List](https://github.com/owiwamasa/sidewalk-surfer-proj/wiki/MVP-Features-List)
 
