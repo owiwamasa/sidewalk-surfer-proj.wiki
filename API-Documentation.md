@@ -29,6 +29,6 @@
 
 
 ## USERS
-- 'GET /users/:id' (Profile Page)
+- 'GET /api/users/:id' (Profile Page)
 
 
