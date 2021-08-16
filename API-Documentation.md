@@ -15,13 +15,13 @@
 
 ## SPOTS
 - 'GET /api/spots' (Home Page/ Map)
-- 'GET /api/spots/:id/media' (Spots Page)
+- 'GET /api/spots/:id' (Spots Page)
 - 'POST /api/spots'
 - 'PUT /api/spots/:id'
 
 
 ## MEDIA 
-- 'GET /api/media/:id' (Media Page)
+- 'GET /api/media/spots/:id' (Media Page)
 - 'POST /api/media/:id'
 - 'PUT /api/media/:id'
 - 'DELETE /api/media/:id'
