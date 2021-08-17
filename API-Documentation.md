@@ -2,6 +2,7 @@
 
 ## Comments
 - 'GET /api/media/:id/comments'
+- 'GET /api/media/:id/comments/:id'
 - 'POST /api/media/:id/comments/:id'
 - 'PUT /api/media/:id/comments/:id'
 - 'DELETE /api/media/:id/comments/:id'
