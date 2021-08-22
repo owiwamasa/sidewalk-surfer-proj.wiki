@@ -22,10 +22,7 @@ Sidewalk Surfer, a Yelp/Instagram clone, is a website for users to discover skat
 * Logged in users can edit and delete their own comments on photos/ videos
 * All users can view comments
 
-5. Followers
-* Logged in users can follow/ unfollow other users
-
-6. Creating skate spots
+5. Creating skate spots
 * Logged in users can create skate spots
 * All users can view skate spots
 
@@ -35,3 +32,6 @@ Sidewalk Surfer, a Yelp/Instagram clone, is a website for users to discover skat
 1. Liking images/ videos
 * Logged in users can like/ unlike skate locations
 * All users can view likes
+
+2. Followers
+* Logged in users can follow/ unfollow other users
